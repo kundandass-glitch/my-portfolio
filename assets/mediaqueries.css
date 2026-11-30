@@ -1,0 +1,81 @@
+@media (max-width: 760px) {
+    .site-header {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .menu-toggle {
+        display: flex;
+        margin-left: auto;
+    }
+
+    .main-nav {
+        display: none;
+        flex: 0 0 100%;
+        flex-direction: column;
+        gap: 0;
+        padding-top: 0.5rem;
+    }
+
+    .menu-checkbox:checked ~ .main-nav {
+        display: flex;
+    }
+
+    .main-nav a {
+        padding: 0.75rem 0.25rem;
+        border-top: 1px solid var(--line);
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-text p {
+        margin-inline: auto;
+    }
+
+    .actions {
+        justify-content: center;
+    }
+
+    .photo {
+        width: min(72vw, 360px);
+        height: auto;
+    }
+
+    .skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .work-item {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .work-meta {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .links {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 520px) {
+    .hero h1 {
+        font-size: clamp(2.2rem, 11vw, 3rem);
+    }
+
+    .about-grid,
+    .education-grid,
+    .skills,
+    .languages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .work-item h3 {
+        font-size: 1.3rem;
+    }
+}
